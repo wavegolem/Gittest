@@ -16,7 +16,10 @@ int main(){
         int w = 0;
         cin >> w;
         string rest;
-        cin >> rest;
+        //cin >> rest;
+        while ((getchar()) != '\n'){}; //liest solange die Zeichen aus dem Buffer ein sodass
+                                       //sie nicht beim nächsten Durchlauf der while schleife 
+                                       //gelesen werden  
         if(w<0){ break; }
         cout << "Es werden " << w << "Zeichen eingelesen, jetzt bitte String eingeben" << endl;
         string eingabe;
