@@ -47,9 +47,11 @@ istream& operator>>(istream& is, Date& d) {
 
 int main() {
     Date d{24, 12, 2001};
+    cout << "d : " << d << endl;
     ostringstream oss;
     oss << d; // write into the string stream
     string st{oss.str()}; // get the content of the stream as a string
+    cout << "st : " << st << endl;
     
     st.replace(0, 2, "01");
     istringstream iss{st}; // initialize new string stream with st
@@ -64,3 +66,6 @@ int main() {
     
     return 0;
 }
+
+
+
