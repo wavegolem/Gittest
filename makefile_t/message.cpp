@@ -1,8 +1,8 @@
-#include "message.h"
+#include "message.hpp"
 #include <iostream>
 
 using namespace std;
 
-void message::printmessage(){
-    cout << "message printed\n";
+void message::printmessage(string str){
+    cout << "message printed: " << str << "\n";
 };

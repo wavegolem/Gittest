@@ -1,8 +1,12 @@
-#include "message.h"
+#include "message.hpp"
+#include <iostream>
 
+using namespace std;
 int main(){
     message m;
-    m.printmessage();
+    string str;
+    cin >> str;
+    m.printmessage(str);
 
     return 0;
 }
